@@ -1,0 +1,5 @@
+{
+  "name": "Bangla RoboBuddy",
+  "description": "A friendly Bengali-speaking robot companion with expressive 3D features.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
